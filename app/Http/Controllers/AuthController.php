@@ -200,7 +200,7 @@ final class AuthController extends Controller
 
         if (is_string($endSessionUrl) && $endSessionUrl !== '') {
             Log::info('marketplace.auth.logout.redirect_end_session', $this->authContext($request));
-            return redirect($endSessionUrl . '?' . http_build_query(['redirect_uri' => url('/')]));
+            return redirect($endSessionUrl);
         }
 
         Log::info('marketplace.auth.logout.redirect_home', $this->authContext($request));
