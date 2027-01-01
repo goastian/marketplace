@@ -13,7 +13,7 @@
 # mantenimiento real (migraciones, limpieza, backups) se hace desde fuera
 # con `podman exec <contenedor> php artisan ...`, sin necesidad de shell.
 
-FROM docker.io/alpine:3.24
+FROM docker.io/alpine:3.25
 
 ENV APP_HOME=/var/www/html \
     COMPOSER_ALLOW_SUPERUSER=1 \
